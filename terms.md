@@ -11,7 +11,8 @@
 GigaSpeak uygulamasını ("Hizmet") kullanarak bu Kullanım Koşullarını ("Koşullar") kabul ettiğinizi beyan etmiş olursunuz. Kabul etmiyorsanız, lütfen Hizmeti kullanmayın.
 
 **Hizmet Sahibi:** Özcan Ceylan
-**İletişim:** ozcanceylan.main@gmail.com
+**İş ve hukuki konular:** ozcanceylanbusiness@outlook.com
+**Genel destek:** ozcanceylan.main@gmail.com
 **Web:** github.com/ozcanceylanmain/gigaspeak-legal
 
 ---
@@ -172,7 +173,8 @@ Koşullar zaman zaman güncellenebilir. Önemli değişiklikler uygulama içinde
 
 ## 12. İletişim
 
-📧 **E-posta:** ozcanceylan.main@gmail.com
+📧 **İş/Hukuk:** ozcanceylanbusiness@outlook.com
+📧 **Destek:** ozcanceylan.main@gmail.com
 🌐 **Web:** github.com/ozcanceylanmain/gigaspeak-legal
 
 ---

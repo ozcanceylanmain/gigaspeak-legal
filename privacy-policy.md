@@ -13,7 +13,8 @@ GigaSpeak ("biz", "uygulamamız"), kullanıcılarımızın gizliliğine değer v
 **Uygulama:** GigaSpeak (com.gigaspeak.app)
 **Platform:** Android (Google Play Store), iOS (App Store)
 **Geliştirici:** Özcan Ceylan
-**İletişim:** ozcanceylan.main@gmail.com
+**İş ve hukuki konular:** ozcanceylanbusiness@outlook.com
+**Genel destek ve geri bildirim:** ozcanceylan.main@gmail.com
 
 ---
 
@@ -102,7 +103,7 @@ KVKK (Türkiye) ve GDPR (AB) kapsamında aşağıdaki haklara sahipsiniz:
 - ✅ Onay'ı geri alma
 - ✅ İtiraz hakkı
 
-Bu hakları kullanmak için **ozcanceylan.main@gmail.com** adresine yazın. 30 gün içinde dönüş yaparız.
+Bu hakları kullanmak için **ozcanceylanbusiness@outlook.com** (KVKK/GDPR talepleri için) veya **ozcanceylan.main@gmail.com** (genel destek) adreslerine yazın. 30 gün içinde dönüş yaparız.
 
 ---
 
@@ -141,7 +142,8 @@ Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler olursa uy
 
 Sorularınız veya gizlilik talepleriniz için:
 
-📧 **E-posta:** ozcanceylan.main@gmail.com
+📧 **İş/Hukuk:** ozcanceylanbusiness@outlook.com
+📧 **Destek/Geri bildirim:** ozcanceylan.main@gmail.com
 🌐 **Web:** [github.com/ozcanceylanmain/gigaspeak-legal](https://github.com/ozcanceylanmain/gigaspeak-legal)
 
 ---

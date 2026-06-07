@@ -19,7 +19,7 @@ Hesabınız **anında silinir**.
 
 Uygulamaya erişimin yoksa, e-posta gönder:
 
-📧 **ozcanceylan.main@gmail.com**
+📧 **ozcanceylanbusiness@outlook.com**
 
 E-postanda şunları belirt:
 - E-posta adresin (hesap için kullandığın)
@@ -55,7 +55,7 @@ Bu veriler **kimliğinize bağlanamaz** — analitik amaçlıdır.
 
 Sorularınız için:
 
-📧 ozcanceylan.main@gmail.com
+📧 ozcanceylanbusiness@outlook.com
 🌐 [github.com/ozcanceylanmain/gigaspeak-legal](https://github.com/ozcanceylanmain/gigaspeak-legal)
 
 ---
@@ -77,7 +77,7 @@ Your account is **deleted immediately**.
 
 If you don't have app access, email:
 
-📧 **ozcanceylan.main@gmail.com**
+📧 **ozcanceylanbusiness@outlook.com**
 
 Include:
 - Email address used for the account
@@ -105,4 +105,4 @@ These are **not linked to your identity**.
 
 ## 📞 Contact
 
-📧 ozcanceylan.main@gmail.com
+📧 ozcanceylanbusiness@outlook.com

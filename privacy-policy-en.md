@@ -13,7 +13,8 @@ GigaSpeak ("we", "our app") values the privacy of our users. This Privacy Policy
 **Application:** GigaSpeak (com.gigaspeak.app)
 **Platform:** Android (Google Play Store), iOS (App Store)
 **Developer:** Ozcan Ceylan
-**Contact:** ozcanceylan.main@gmail.com
+**Business and legal:** ozcanceylanbusiness@outlook.com
+**General support and feedback:** ozcanceylan.main@gmail.com
 
 ---
 
@@ -100,7 +101,7 @@ Under GDPR (EU) and KVKK (Turkey), you have the following rights:
 - ✅ Withdraw consent
 - ✅ Object to processing
 
-To exercise these rights, write to **ozcanceylan.main@gmail.com**. We respond within 30 days.
+To exercise these rights, write to **ozcanceylanbusiness@outlook.com** (GDPR/KVKK requests) or **ozcanceylan.main@gmail.com** (general support). We respond within 30 days.
 
 ---
 
@@ -139,7 +140,8 @@ We may update this policy occasionally. Important changes will be notified in-ap
 
 For questions or privacy requests:
 
-📧 **Email:** ozcanceylan.main@gmail.com
+📧 **Business/Legal:** ozcanceylanbusiness@outlook.com
+📧 **Support/Feedback:** ozcanceylan.main@gmail.com
 🌐 **Web:** [github.com/ozcanceylanmain/gigaspeak-legal](https://github.com/ozcanceylanmain/gigaspeak-legal)
 
 ---

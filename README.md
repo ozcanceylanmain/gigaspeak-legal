@@ -15,5 +15,5 @@ Gizlilik Politikası ve Kullanım Koşulları — GigaSpeak mobil uygulaması i�
 
 ## 📞 İletişim
 
-- **E-posta:** ozcanceylan.main@gmail.com
+- **E-posta:** ozcanceylanbusiness@outlook.com
 - **Uygulama:** [Google Play](https://play.google.com/store/apps/details?id=com.gigaspeak.app)

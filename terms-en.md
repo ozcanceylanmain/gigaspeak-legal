@@ -11,7 +11,8 @@
 By using the GigaSpeak application ("Service"), you agree to these Terms of Service ("Terms"). If you do not agree, please do not use the Service.
 
 **Service Owner:** Ozcan Ceylan
-**Contact:** ozcanceylan.main@gmail.com
+**Business and legal:** ozcanceylanbusiness@outlook.com
+**General support:** ozcanceylan.main@gmail.com
 **Web:** github.com/ozcanceylanmain/gigaspeak-legal
 
 ---
@@ -171,7 +172,8 @@ Terms may be updated. Important changes notified in-app. Continued use = accepta
 
 ## 12. Contact
 
-📧 **Email:** ozcanceylan.main@gmail.com
+📧 **Business/Legal:** ozcanceylanbusiness@outlook.com
+📧 **Support:** ozcanceylan.main@gmail.com
 🌐 **Web:** github.com/ozcanceylanmain/gigaspeak-legal
 
 ---
